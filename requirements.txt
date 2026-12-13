@@ -5,7 +5,7 @@ charset-normalizer==3.5.2
 crispy-bootstrap5==2026.9
 cryptography==50.0.2
 defusedxml==0.7.1
-django==6.1.2
+django==6.1.4
 django-allauth==65.21.1
 django-crispy-forms==2.7
 django-debug-toolbar==8.0.0
